@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "PORT=3000 next dev",
-    "build": "next build",
-    "start": "PORT=3000 next start -p 3000",
+    "dev": "node init && PORT=3000 next dev",
+    "build": "node init && next build",
+    "start": "node init && PORT=3000 next start -p 3000",
     "lint": "next lint"
   },
   "dependencies": {
